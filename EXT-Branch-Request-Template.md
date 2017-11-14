@@ -1,4 +1,4 @@
-```
+```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:paginlation="">
   <soapenv:Header/>
   <soapenv:Body>
@@ -13,7 +13,7 @@
       <paginlation:AWSSecret>AWS secret</paginlation:AWSSecret>
       <paginlation:Request>
         <soapenv:Envelope>
-          **Original Request**
+          Original Request
         </soapenv:Envelope>
       </paginlation:Request>
     </paginlation:ProxyReuqst>
