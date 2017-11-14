@@ -1,5 +1,3 @@
-Welcome to the PaginationProxyServlet wiki!
-
 Currently, there are five active branches:
 1. master branch: it will concatinate files locally and it respects page order.
 
