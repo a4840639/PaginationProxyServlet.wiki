@@ -4,4 +4,4 @@ Before building the deployable package, you need first configure all the paramet
 You also need to place a XSLT file in an appropriate location, even for the EXT branch.<br />
 Note that the Amazon Java SDK will utilize [the Default Credential Provider Chain](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html) expect for the EXT branch.<br />
 
-After the set-up, executing 'mvn clean install' command will generate a .war deployable file in the target folder.
+After the conguration, executing 'mvn clean install' command will generate a .war deployable file in the target folder.
