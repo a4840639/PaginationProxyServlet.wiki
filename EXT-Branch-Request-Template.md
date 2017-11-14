@@ -4,8 +4,8 @@
   <soapenv:Body>
     <paginlation:ProxyReuqst>
       <paginlation:Endpoint>Endpoint</paginlation:Endpoint>
-      <paginlation:Page>Page number element tag</paginlation:Page>
-      <paginlation:TotalPages>Total number of pages element tag </paginlation:TotalPages>
+      <paginlation:Page>XML tag to the page number element</paginlation:Page>
+      <paginlation:TotalPages>XML tag to the total number of pages element</paginlation:TotalPages>
       <paginlation:XSLT>Resource URI to the pre-included XSLT file</paginlation:XSLT>
       <paginlation:BucketName>S3 bucket name</paginlation:BucketName>
       <paginlation:S3RegionName>S3 region</paginlation:S3RegionName>
